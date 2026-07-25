@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Berikon Kebab — Handgemacht. Feurig. Ehrlich.</title>
+<meta name="description" content="Berikon Kebab: Frisch zubereiteter Döner, Dürüm und Grillspezialitäten in Berikon. Täglich frisch, handgeschnitten, mit Herz gemacht.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grain-overlay" aria-hidden="true"></div>
+
+<!-- NAVIGATION -->
+<header class="nav" id="nav">
+  <div class="nav__inner container">
+    <a href="#top" class="logo">
+      <span class="logo__mark">BK</span>
+      <span class="logo__text">Berikon<em>Kebab</em></span>
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#ueber-uns" class="nav__link">Über uns</a>
+      <a href="#speisekarte" class="nav__link">Speisekarte</a>
+      <a href="#vorteile" class="nav__link">Vorteile</a>
+      <a href="#galerie" class="nav__link">Galerie</a>
+      <a href="#bewertungen" class="nav__link">Bewertungen</a>
+      <a href="#oeffnungszeiten" class="nav__link">Öffnungszeiten</a>
+      <a href="#kontakt" class="nav__link">Kontakt</a>
+    </nav>
+
+    <a href="#kontakt" class="btn btn--primary btn--sm nav__cta">Tisch reservieren</a>
+
+    <button class="nav__burger" id="navBurger" aria-label="Menü öffnen" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__skewer" aria-hidden="true">
+    <svg viewBox="0 0 600 40" xmlns="http://www.w3.org/2000/svg">
+      <line x1="10" y1="20" x2="590" y2="20" stroke="#8a5a2b" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="70" cy="20" r="17" fill="#C1652F"/>
+      <circle cx="130" cy="20" r="14" fill="#E8A73F"/>
+      <circle cx="185" cy="20" r="15" fill="#A32F2F"/>
+      <circle cx="245" cy="20" r="16" fill="#C1652F"/>
+      <circle cx="305" cy="20" r="13" fill="#E8A73F"/>
+      <circle cx="360" cy="20" r="15" fill="#A32F2F"/>
+      <circle cx="420" cy="20" r="16" fill="#C1652F"/>
+      <circle cx="480" cy="20" r="14" fill="#E8A73F"/>
+      <circle cx="535" cy="20" r="15" fill="#A32F2F"/>
+    </svg>
+  </div>
+
+  <div class="container hero__inner">
+    <p class="eyebrow reveal">Berikon, Aargau · Familienbetrieb seit Generationen</p>
+    <h1 class="hero__title reveal">
+      Feuer.<br>
+      Fleisch.<br>
+      <span class="hero__title--accent">Handwerk.</span>
+    </h1>
+    <p class="hero__text reveal">
+      Bei uns dreht sich alles um den perfekten Moment am Grill: hauchdünn geschnittenes Fleisch,
+      knuspriges Fladenbrot und Saucen nach eigenem Rezept. Kein Fast Food von der Stange —
+      sondern Kebab, wie er sein sollte.
+    </p>
+    <div class="hero__actions reveal">
+      <a href="#speisekarte" class="btn btn--primary">Speisekarte entdecken</a>
+      <a href="#kontakt" class="btn btn--ghost">Route &amp; Kontakt</a>
+    </div>
+
+    <div class="hero__badges reveal">
+      <div class="badge"><span>🔥</span>Täglich frisch zubereitet</div>
+      <div class="badge"><span>🥙</span>Handgeschnittenes Fleisch</div>
+      <div class="badge"><span>✅</span>Halal-zertifiziert</div>
+    </div>
+  </div>
+
+  <a href="#ueber-uns" class="scroll-hint" aria-label="Nach unten scrollen">
+    <span></span>
+  </a>
+</section>
+
+<div class="divider divider--skewer" aria-hidden="true">
+  <svg viewBox="0 0 1200 32" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <line x1="0" y1="16" x2="1200" y2="16" stroke="currentColor" stroke-width="3" stroke-dasharray="2 14" stroke-linecap="round"/>
+  </svg>
+</div>
+
+<!-- ÜBER UNS -->
+<section class="section" id="ueber-uns">
+  <div class="container split">
+    <div class="split__media reveal">
+      <div class="ph-image ph-image--tall">
+        <span class="ph-image__tag">Platzhalterbild — Grillstation</span>
+      </div>
+      <div class="split__media-chip reveal">
+        <strong>15+</strong>
+        <span>Jahre Grill­erfahrung in der Familie</span>
+      </div>
+    </div>
+
+    <div class="split__content">
+      <p class="eyebrow reveal">Unsere Geschichte</p>
+      <h2 class="h2 reveal">Was in der alten Heimat begann, brutzelt heute in Berikon weiter</h2>
+      <p class="reveal">
+        Unsere Familie hat das Grillhandwerk über drei Generationen weitergegeben — von den Basaren
+        Anatoliens bis in die gute Stube von Berikon. Jedes Rezept, jede Gewürzmischung und jede
+        Sauce ist über Jahre verfeinert worden, bevor sie es auf unsere Karte geschafft hat.
+      </p>
+      <p class="reveal">
+        Wir glauben, dass ein guter Kebab kein Kompromiss ist. Deshalb schneiden wir unser Fleisch
+        von Hand, backen unser Fladenbrot frisch und verzichten bewusst auf Fertigprodukte. Das
+        schmeckt man — und das sehen Sie an unseren Stammgästen.
+      </p>
+      <ul class="check-list reveal">
+        <li>Fleisch aus regionaler und kontrollierter Herkunft</li>
+        <li>Saucen &amp; Marinaden nach eigenem Familienrezept</li>
+        <li>Frisches Gemüse, täglich neu geschnitten</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STREIFEN 1 -->
+<section class="cta-strip reveal">
+  <div class="container cta-strip__inner">
+    <div>
+      <h3>Hunger auf den besten Döner in Berikon?</h3>
+      <p>Rufen Sie an und bestellen Sie zur Abholung — frisch vom Grill in wenigen Minuten.</p>
+    </div>
+    <a href="#kontakt" class="btn btn--dark">Jetzt anrufen &amp; bestellen</a>
+  </div>
+</section>
+
+<!-- SPEISEKARTE / LEISTUNGEN -->
+<section class="section section--dark" id="speisekarte">
+  <div class="container">
+    <p class="eyebrow eyebrow--light reveal">Unsere Spezialitäten</p>
+    <h2 class="h2 h2--light reveal">Von der Rolle bis zum Teller — alles frisch vom Spiess</h2>
+    <p class="section-lead reveal">
+      Ob schnell zwischendurch oder als grosser Teller für den Feierabend: unsere Karte bietet für
+      jeden Geschmack die passende Grillspezialität.
+    </p>
+
+    <div class="menu-grid">
+      <article class="menu-card reveal">
+        <div class="menu-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M8 34c8-2 24-2 32 0" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M12 34c0-12 4-22 12-22s12 10 12 22" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><path d="M24 12v-4" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Döner Kebab</h3>
+        <p>Warmes Fladenbrot, hauchdünn geschnittenes Fleisch, knackiges Gemüse und Ihre Wahl an
+        hausgemachten Saucen.</p>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><rect x="10" y="14" width="28" height="20" rx="10" stroke="currentColor" stroke-width="2.5"/><path d="M16 24h16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Dürüm Wrap</h3>
+        <p>Dünner Weizen-Wrap, straff gerollt und gefüllt mit zartem Grillfleisch und frischem
+        Salat — perfekt für unterwegs.</p>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="14" stroke="currentColor" stroke-width="2.5"/><path d="M17 24h14M24 17v14" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Kebab-Teller</h3>
+        <p>Grosszügige Portion Grillfleisch mit Reis oder Pommes, Salat und Sauce nach Wahl —
+        für den grossen Hunger.</p>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M8 30h32l-4 8H12z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M14 30c0-10 4-18 10-18s10 8 10 18" stroke="currentColor" stroke-width="2.5"/></svg>
+        </div>
+        <h3>Lahmacun</h3>
+        <p>Knuspriger Fladen mit würziger Hackfleisch-Note, belegt mit frischem Salat und einem
+        Spritzer Zitrone.</p>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M24 8c6 4 10 10 10 16a10 10 0 1 1-20 0c0-6 4-12 10-16Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Vegetarisch</h3>
+        <p>Gegrilltes Gemüse, Falafel und Halloumi in Brot oder Wrap — genauso viel Geschmack,
+        ganz ohne Fleisch.</p>
+      </article>
+
+      <article class="menu-card reveal">
+        <div class="menu-card__icon">
+          <svg viewBox="0 0 48 48" fill="none"><path d="M10 36h28M14 36V18a4 4 0 0 1 4-4h12a4 4 0 0 1 4 4v18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Beilagen &amp; Salate</h3>
+        <p>Von Pommes über Reis bis zum frischen Krautsalat — die perfekte Ergänzung zu jedem
+        Gericht.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- VORTEILE -->
+<section class="section" id="vorteile">
+  <div class="container">
+    <p class="eyebrow reveal">Warum Berikon Kebab</p>
+    <h2 class="h2 reveal">Qualität, die man schmeckt — nicht nur behauptet</h2>
+
+    <div class="advantages-grid">
+      <div class="advantage reveal">
+        <div class="advantage__num">01</div>
+        <h3>Frische statt Tiefkühltruhe</h3>
+        <p>Wir bereiten Fleisch, Saucen und Salate jeden Tag frisch zu — nichts liegt lange auf
+        Vorrat.</p>
+      </div>
+      <div class="advantage reveal">
+        <div class="advantage__num">02</div>
+        <h3>Von Hand geschnitten</h3>
+        <p>Kein industrieller Spiess: Unser Fleisch wird von Hand zugeschnitten und gewürzt, wie
+        es das Familienrezept vorgibt.</p>
+      </div>
+      <div class="advantage reveal">
+        <div class="advantage__num">03</div>
+        <h3>Faire, ehrliche Preise</h3>
+        <p>Grosszügige Portionen zu einem Preis, der stimmt — ohne versteckte Aufpreise.</p>
+      </div>
+      <div class="advantage reveal">
+        <div class="advantage__num">04</div>
+        <h3>Schnell &amp; unkompliziert</h3>
+        <p>Ideal für die Mittagspause: Ihre Bestellung ist in wenigen Minuten grillfrisch
+        servierbereit.</p>
+      </div>
+      <div class="advantage reveal">
+        <div class="advantage__num">05</div>
+        <h3>Halal-zertifiziert</h3>
+        <p>Alle Fleischprodukte stammen aus halal-zertifizierter, kontrollierter Herkunft.</p>
+      </div>
+      <div class="advantage reveal">
+        <div class="advantage__num">06</div>
+        <h3>Herzlicher Empfang</h3>
+        <p>Bei uns sind Sie kein Gast, sondern Teil der Nachbarschaft — das spürt man beim
+        Reinkommen.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section class="section section--muted" id="galerie">
+  <div class="container">
+    <p class="eyebrow reveal">Einblicke</p>
+    <h2 class="h2 reveal">Ein Blick auf unseren Grill</h2>
+    <p class="section-lead reveal">Platzhalterbilder — die finalen Fotos unseres Ladens folgen in Kürze.</p>
+
+    <div class="gallery">
+      <div class="ph-image gallery__item reveal"><span class="ph-image__tag">Platzhalter · Ladenlokal</span></div>
+      <div class="ph-image gallery__item gallery__item--tall reveal"><span class="ph-image__tag">Platzhalter · Grillspiess</span></div>
+      <div class="ph-image gallery__item reveal"><span class="ph-image__tag">Platzhalter · Zubereitung</span></div>
+      <div class="ph-image gallery__item reveal"><span class="ph-image__tag">Platzhalter · Fertiges Gericht</span></div>
+      <div class="ph-image gallery__item gallery__item--tall reveal"><span class="ph-image__tag">Platzhalter · Zutaten</span></div>
+      <div class="ph-image gallery__item reveal"><span class="ph-image__tag">Platzhalter · Theke</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BEWERTUNGEN -->
+<section class="section" id="bewertungen">
+  <div class="container">
+    <p class="eyebrow reveal">Stimmen unserer Gäste</p>
+    <h2 class="h2 reveal">Das sagen unsere Stammgäste</h2>
+
+    <div class="testimonials">
+      <div class="testimonial-track" id="testimonialTrack">
+        <article class="testimonial reveal">
+          <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+          <p>„Der beste Döner der Gegend — das Fleisch ist wirklich zart und die Sauce macht den
+          Unterschied. Wir kommen seit Jahren hierher.“</p>
+          <div class="testimonial__author">
+            <div class="avatar">S.M.</div>
+            <div><strong>Sandra M.</strong><span>Stammkundin</span></div>
+          </div>
+        </article>
+
+        <article class="testimonial reveal">
+          <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+          <p>„Man merkt sofort, dass hier alles frisch gemacht wird. Freundliches Team, schnelle
+          Bedienung, faire Preise.“</p>
+          <div class="testimonial__author">
+            <div class="avatar">D.K.</div>
+            <div><strong>David K.</strong><span>Nachbar aus Berikon</span></div>
+          </div>
+        </article>
+
+        <article class="testimonial reveal">
+          <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+          <p>„Unser fester Mittagspausen-Treffpunkt. Der Kebab-Teller ist grosszügig und immer auf
+          den Punkt gegrillt.“</p>
+          <div class="testimonial__author">
+            <div class="avatar">L.R.</div>
+            <div><strong>Lea R.</strong><span>Büro-Nachbarin</span></div>
+          </div>
+        </article>
+
+        <article class="testimonial reveal">
+          <div class="stars" aria-label="5 von 5 Sternen">★★★★★</div>
+          <p>„Endlich ein Kebab-Laden, bei dem auch die vegetarische Variante nicht nur eine
+          Notlösung ist. Absolute Empfehlung.“</p>
+          <div class="testimonial__author">
+            <div class="avatar">P.H.</div>
+            <div><strong>Pascal H.</strong><span>Vegetarier &amp; Fan</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="testimonial-dots" id="testimonialDots"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA STREIFEN 2 -->
+<section class="cta-strip cta-strip--accent reveal">
+  <div class="container cta-strip__inner">
+    <div>
+      <h3>Reservieren Sie Ihren Tisch für heute Abend</h3>
+      <p>Für Gruppen und Familienfeiern empfehlen wir eine kurze Voranmeldung — wir richten Ihnen gerne Platz ein.</p>
+    </div>
+    <a href="#kontakt" class="btn btn--dark">Tisch reservieren</a>
+  </div>
+</section>
+
+<!-- KONTAKT + ÖFFNUNGSZEITEN -->
+<section class="section" id="kontakt">
+  <div class="container">
+    <p class="eyebrow reveal">Kontakt</p>
+    <h2 class="h2 reveal">Schreiben Sie uns oder schauen Sie vorbei</h2>
+
+    <div class="contact-grid">
+      <form class="contact-form reveal" id="contactForm" novalidate>
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Ihr Name" required>
+            <span class="field__error" data-error-for="name"></span>
+          </div>
+          <div class="field">
+            <label for="email">E-Mail</label>
+            <input type="email" id="email" name="email" placeholder="ihre@email.ch" required>
+            <span class="field__error" data-error-for="email"></span>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="phone">Telefon (optional)</label>
+            <input type="tel" id="phone" name="phone" placeholder="079 000 00 00">
+          </div>
+          <div class="field">
+            <label for="subject">Betreff</label>
+            <select id="subject" name="subject">
+              <option value="reservierung">Tischreservierung</option>
+              <option value="bestellung">Frage zur Bestellung</option>
+              <option value="feedback">Feedback</option>
+              <option value="sonstiges">Sonstiges</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">Nachricht</label>
+          <textarea id="message" name="message" rows="5" placeholder="Ihre Nachricht an uns …" required></textarea>
+          <span class="field__error" data-error-for="message"></span>
+        </div>
+        <button type="submit" class="btn btn--primary btn--full">Nachricht senden</button>
+        <p class="form-success" id="formSuccess" role="status">Danke! Ihre Nachricht wurde erfasst — wir melden uns in Kürze.</p>
+      </form>
+
+      <div class="contact-side">
+        <div class="info-card reveal">
+          <h3>Adresse</h3>
+          <p>Berikon Kebab<br>Zentralstrasse 12<br>8965 Berikon, AG</p>
+        </div>
+        <div class="info-card reveal">
+          <h3>Kontakt</h3>
+          <p><a href="tel:+41560000000">056 000 00 00</a><br>
+          <a href="mailto:info@berikon-kebab.ch">info@berikon-kebab.ch</a></p>
+        </div>
+
+        <div class="info-card reveal" id="oeffnungszeiten">
+          <h3>Öffnungszeiten</h3>
+          <table class="hours-table">
+            <tbody>
+              <tr><td>Montag</td><td>11:00 – 21:30</td></tr>
+              <tr><td>Dienstag</td><td>11:00 – 21:30</td></tr>
+              <tr><td>Mittwoch</td><td>11:00 – 21:30</td></tr>
+              <tr><td>Donnerstag</td><td>11:00 – 21:30</td></tr>
+              <tr class="hours-table__highlight"><td>Freitag</td><td>11:00 – 22:30</td></tr>
+              <tr class="hours-table__highlight"><td>Samstag</td><td>11:00 – 22:30</td></tr>
+              <tr><td>Sonntag</td><td>12:00 – 21:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="map-block reveal">
+      <div class="map-placeholder">
+        <div class="map-placeholder__grid" aria-hidden="true"></div>
+        <div class="map-placeholder__pin">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s7-7.2 7-12.5A7 7 0 0 0 5 9.5C5 14.8 12 22 12 22Z" fill="currentColor"/><circle cx="12" cy="9.5" r="2.5" fill="#221D17"/></svg>
+        </div>
+        <p class="map-placeholder__label">Kartenausschnitt (Platzhalter) — Zentralstrasse 12, 8965 Berikon</p>
+      </div>
+      <a href="https://www.google.com/maps/search/?api=1&query=Zentralstrasse+12+8965+Berikon" target="_blank" rel="noopener" class="btn btn--ghost btn--dark-ghost">Route in Google Maps öffnen</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <a href="#top" class="logo logo--footer">
+        <span class="logo__mark">BK</span>
+        <span class="logo__text">Berikon<em>Kebab</em></span>
+      </a>
+      <p>Handgemachter Kebab mit Charakter — frisch gegrillt in Berikon, seit Generationen mit
+      Herz und Familienrezept zubereitet.</p>
+      <div class="footer__socials">
+        <a href="#" aria-label="Instagram" class="social-dot">IG</a>
+        <a href="#" aria-label="Facebook" class="social-dot">FB</a>
+        <a href="#" aria-label="WhatsApp" class="social-dot">WA</a>
+      </div>
+    </div>
+
+    <div class="footer__col">
+      <h4>Navigation</h4>
+      <a href="#ueber-uns">Über uns</a>
+      <a href="#speisekarte">Speisekarte</a>
+      <a href="#vorteile">Vorteile</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#bewertungen">Bewertungen</a>
+    </div>
+
+    <div class="footer__col">
+      <h4>Kontakt</h4>
+      <a href="tel:+41560000000">056 000 00 00</a>
+      <a href="mailto:info@berikon-kebab.ch">info@berikon-kebab.ch</a>
+      <span>Zentralstrasse 12, 8965 Berikon</span>
+    </div>
+
+    <div class="footer__col">
+      <h4>Öffnungszeiten</h4>
+      <span>Mo – Do: 11:00 – 21:30</span>
+      <span>Fr – Sa: 11:00 – 22:30</span>
+      <span>So: 12:00 – 21:00</span>
+    </div>
+  </div>
+
+  <div class="footer__bottom container">
+    <span>© <span id="year"></span> Berikon Kebab. Alle Rechte vorbehalten.</span>
+    <span>Gestaltet als Beispiel-Website · Alle Inhalte sind Platzhalter</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Nach oben scrollen">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
