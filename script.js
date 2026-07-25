@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     updateActiveLink();
   };
   window.addEventListener('scroll', onScroll, { passive: true });
-  onScroll();
+ 
 
   toTop.addEventListener('click', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -50,7 +50,7 @@ document.addEventListener('DOMContentLoaded', () => {
       link.classList.toggle('is-active', match);
     });
   }
-
+ onScroll();
   /* ---------- Scroll Reveal Animations ---------- */
   const revealEls = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {
